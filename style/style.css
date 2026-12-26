@@ -1,0 +1,44 @@
+[data-bs-theme="light"] {
+    --bs-body-bg: #faf3e8;            
+    --bs-body-bg-rgb: 250, 243, 232;    
+
+    --bs-tertiary-bg: #f1e4d1;          
+    --bs-tertiary-bg-rgb: 241, 228, 209;
+
+    --bs-body-color: #2c241e;           
+    --bs-secondary-color: #6b5d52;      
+    --bs-border-color: #e2d3be;       
+
+    --bs-primary: #c85a32;          
+    --bs-primary-rgb: 200, 90, 50;
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: #1a1614;
+    --bs-body-bg-rgb: 26, 22, 20;
+
+    --bs-tertiary-bg: #241f1c;
+    --bs-tertiary-bg-rgb: 36, 31, 28;
+
+    --bs-primary: #e07a52;
+    --bs-primary-rgb: 224, 122, 82;
+}
+
+.proj1{
+    max-height: 200px;
+    object-fit: contain;
+}
+
+body{
+    font-family : 'Lucida Sans';
+}
+
+.logo_form{
+    max-height: 60px;
+}
+#img_princ{
+    max-width: 280px;;
+}
+.nav-item{
+    border-radius: 6px;
+}
